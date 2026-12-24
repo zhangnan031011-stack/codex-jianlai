@@ -1,0 +1,28 @@
+# Build products and release files
+/bin/
+/obj/
+/dist/
+/artifacts/
+*.exe
+*.pdb
+*.dll
+*.zip
+*.mp4
+*.log
+*.tmp
+
+# Local app data and editor files
+preferences.json
+original-appearance.json
+layer-status.json
+config.toml
+auth.json
+.env
+.env.*
+.codex/
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini

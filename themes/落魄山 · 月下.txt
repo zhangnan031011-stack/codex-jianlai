@@ -1,0 +1,1 @@
+codex-theme-v1:{"codeThemeId":"night-owl","theme":{"accent":"#68D9BD","accentSource":"custom","contrast":60,"fonts":{"ui":null,"code":null},"ink":"#E3F1EB","opaqueWindows":true,"semanticColors":{"diffAdded":"#7AD9AC","diffRemoved":"#FF8D85","skill":"#F0C584"},"surface":"#0C2023"},"variant":"dark"}
